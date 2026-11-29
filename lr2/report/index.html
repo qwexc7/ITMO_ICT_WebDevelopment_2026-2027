@@ -1,0 +1,1008 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr1/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Лабораторная работа №2 - Веб-программирование. Прудий Ярослав. К3342</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no2" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Прудий Ярослав. К3342" class="md-header__button md-logo" aria-label="Веб-программирование. Прудий Ярослав. К3342" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Прудий Ярослав. К3342
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Лабораторная работа №2
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Прудий Ярослав. К3342" class="md-nav__button md-logo" aria-label="Веб-программирование. Прудий Ярослав. К3342" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Прудий Ярослав. К3342
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №2
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Индивидуальный вариант
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Модель данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Пользовательская модель
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка корректности бронирования
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация клиентской части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализация клиентской части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Каталог, поиск и фильтрация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Страница отеля
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание бронирования
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление своими бронированиями
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отзывы
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Административные возможности
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Разграничение прав в клиентском интерфейсе
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Маршруты приложения
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Индивидуальный вариант
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель данных
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Модель данных">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Пользовательская модель
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Проверка корректности бронирования
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация клиентской части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализация клиентской части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Каталог, поиск и фильтрация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Страница отеля
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание бронирования
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Управление своими бронированиями
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Отзывы
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Административные возможности
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Разграничение прав в клиентском интерфейсе
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Маршруты приложения
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no2">Лабораторная работа №2. Сервис бронирования отелей</h1>
+<p><strong>Выполнил:</strong> Прудий Ярослав<br />
+<strong>Группа:</strong> К3342</p>
+<h2 id="_1">Цель работы</h2>
+<p>Освоить разработку web-приложения средствами Django: спроектировать реляционную модель данных, настроить PostgreSQL, реализовать серверную логику, шаблоны Jinja2, разграничение прав, формы, фильтрацию и пагинацию.</p>
+<h2 id="_2">Индивидуальный вариант</h2>
+<p>Вариант 1 — «Список отелей». В приложении хранятся сведения об отелях, владельцах, адресах, типах и стоимости номеров, вместимости и удобствах. Пользователь может зарегистрироваться, просматривать каталог, бронировать номера, изменять и удалять собственные бронирования и оставлять отзывы после проживания.</p>
+<p>Администратор управляет справочниками через Django Admin, заселяет и выселяет гостей, а в клиентской части получает отчёт о постояльцах за последний месяц.</p>
+<h2 id="_3">Структура проекта</h2>
+<p>Проект разделён на приложение <code>accounts</code>, отвечающее за пользователей, и приложение <code>hotels</code>, содержащее предметную область бронирования.</p>
+<pre><code class="language-text">hotel_project/
+├── accounts/               # регистрация, вход и пользовательская модель
+├── hotels/                 # отели, номера, бронирования и отзывы
+├── templates/              # Jinja2-шаблоны
+├── static/css/styles.css   # стили клиентской части
+├── hotel_booking/          # настройки и корневая маршрутизация
+└── manage.py
+</code></pre>
+<h2 id="_4">Модель данных</h2>
+<table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Основные поля и связи</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>User</code></td>
+<td><code>username</code>, <code>email</code>, <code>phone_number</code>, <code>is_staff</code></td>
+<td>пользователь, владелец отеля или администратор</td>
+</tr>
+<tr>
+<td><code>Hotel</code></td>
+<td><code>owner → User</code>, <code>name</code>, <code>address</code>, <code>description</code></td>
+<td>сведения об отеле</td>
+</tr>
+<tr>
+<td><code>Amenity</code></td>
+<td><code>name</code></td>
+<td>справочник удобств</td>
+</tr>
+<tr>
+<td><code>RoomType</code></td>
+<td><code>hotel → Hotel</code>, <code>amenities ↔ Amenity</code>, <code>price_per_night</code>, <code>capacity</code></td>
+<td>тип, цена и вместимость номера</td>
+</tr>
+<tr>
+<td><code>Room</code></td>
+<td><code>hotel → Hotel</code>, <code>room_type → RoomType</code>, <code>number</code>, <code>is_active</code></td>
+<td>конкретный физический номер</td>
+</tr>
+<tr>
+<td><code>Reservation</code></td>
+<td><code>guest → User</code>, <code>room → Room</code>, даты, статус, стоимость</td>
+<td>бронирование и состояние проживания</td>
+</tr>
+<tr>
+<td><code>Review</code></td>
+<td><code>author → User</code>, <code>reservation → Reservation</code>, <code>rating</code>, <code>text</code></td>
+<td>отзыв о завершённом проживании</td>
+</tr>
+</tbody>
+</table>
+<p>Связи между сущностями:</p>
+<pre><code class="language-text">User 1 ─── N Hotel
+Hotel 1 ─── N RoomType  N ─── N Amenity
+Hotel 1 ─── N Room
+RoomType 1 ─── N Room
+User 1 ─── N Reservation N ─── 1 Room
+Reservation 1 ─── 0..1 Review
+</code></pre>
+<h3 id="_5">Пользовательская модель</h3>
+<p>Модель пользователя расширяет стандартный <code>AbstractUser</code>. Это сохраняет готовые механизмы Django для паролей, групп и разрешений, но позволяет добавить уникальную электронную почту и номер телефона.</p>
+<pre><code class="language-python">class User(AbstractUser):
+    email = models.EmailField(unique=True)
+    phone_number = models.CharField(max_length=20, blank=True)
+
+    REQUIRED_FIELDS = [&quot;email&quot;]
+</code></pre>
+<p>В настройках проекта она подключена параметром <code>AUTH_USER_MODEL = "accounts.User"</code>. Остальные модели ссылаются на неё через <code>settings.AUTH_USER_MODEL</code>, поэтому приложение не зависит от конкретной реализации пользователя.</p>
+<h3 id="_6">Проверка корректности бронирования</h3>
+<p>Модель и форма проверяют, что дата выезда позже даты заезда, количество гостей не превышает вместимость, а один номер не занят пересекающимся активным бронированием. Итоговая цена вычисляется автоматически как произведение числа ночей на стоимость типа номера.</p>
+<pre><code class="language-python">conflicting = Reservation.objects.filter(
+    room=self.room,
+    status__in=(&quot;pending&quot;, &quot;confirmed&quot;, &quot;checked_in&quot;),
+    check_in_date__lt=self.check_out_date,
+    check_out_date__gt=self.check_in_date,
+).exclude(pk=self.pk)
+</code></pre>
+<h2 id="_7">Реализация клиентской части</h2>
+<h3 id="_8">Регистрация и авторизация</h3>
+<p>Регистрация выполнена отдельной формой на основе <code>UserCreationForm</code>. После успешного создания аккаунта пользователь переходит на страницу входа. Неавторизованный посетитель может изучать каталог, но для бронирования перенаправляется на страницу входа.</p>
+<p><img alt="Форма регистрации нового пользователя" src="../images/registration.png" /></p>
+<h3 id="_9">Каталог, поиск и фильтрация</h3>
+<p>Каталог реализован представлением <code>HotelListView</code>. ORM-запрос сразу вычисляет минимальную стоимость номера и средний рейтинг отеля. Поддерживаются текстовый поиск, фильтры по вместимости, диапазону цены и удобствам, а также сортировка по названию, цене и рейтингу.</p>
+<pre><code class="language-python">class HotelListView(ListView):
+    model = Hotel
+    template_name = &quot;hotels/hotel_list.jinja2&quot;
+    context_object_name = &quot;hotels&quot;
+    paginate_by = 6
+</code></pre>
+<p>Параметры фильтрации хранятся в query string и сохраняются при переходе между страницами. Для большого количества страниц используется сокращённый диапазон <code>get_elided_page_range</code>, поэтому навигация не превращается в длинный список номеров.</p>
+<p><img alt="Каталог доступных отелей" src="../images/hotel-catalog.png" /></p>
+<p><img alt="Фильтрация отелей по заданным параметрам" src="../images/catalog-filter.png" /></p>
+<p><img alt="Навигация по страницам каталога" src="../images/catalog-filter-pagination.png" /></p>
+<h3 id="_10">Страница отеля</h3>
+<p>На странице выводятся описание и адрес отеля, владелец, типы номеров, вместимость, стоимость, удобства, количество активных номеров и отзывы. Кнопка бронирования передаёт идентификатор типа номера в форму.</p>
+<p><img alt="Подробная информация об отеле и типах номеров" src="../images/hotel-detail.png" /></p>
+<h3 id="_11">Создание бронирования</h3>
+<p>Пользователь выбирает даты и число гостей. Контроллер ищет свободный физический номер выбранного типа. Если все номера заняты, форма показывает ошибку и данные не сохраняются.</p>
+<pre><code class="language-python">room = find_available_room(
+    self.get_room_type(),
+    form.cleaned_data[&quot;check_in_date&quot;],
+    form.cleaned_data[&quot;check_out_date&quot;],
+)
+</code></pre>
+<p><img alt="Форма бронирования номера" src="../images/reservation-form.png" /></p>
+<h3 id="_12">Управление своими бронированиями</h3>
+<p>Страница «Мои бронирования» показывает пользователю только его записи. Редактирование и удаление разрешено для статусов «ожидает подтверждения» и «подтверждено». Ограничение выполняется на сервере через фильтрацию <code>guest=self.request.user</code>, поэтому подмена URL не открывает чужое бронирование.</p>
+<p><img alt="Список бронирований текущего пользователя" src="../images/my-reservations.png" /></p>
+<h3 id="_13">Отзывы</h3>
+<p>Отзыв можно создать только для собственного завершённого проживания и только один раз. Вместе с текстом сохраняются автор, номер, период проживания и оценка от 1 до 10.</p>
+<p><img alt="Отзывы гостей с оценками и периодами проживания" src="../images/reviews.png" /></p>
+<h2 id="_14">Административные возможности</h2>
+<p>Все предметные модели зарегистрированы в Django Admin. Для бронирований реализованы административные действия «Заселить выбранных гостей» и «Выселить выбранных гостей». Они изменяют статус и сохраняют фактическое время операции.</p>
+<p><img alt="Управление бронированиями и действия администратора" src="../images/admin-reservation-actions.png" /></p>
+<h2 id="_15">Разграничение прав в клиентском интерфейсе</h2>
+<p>Для обычного пользователя доступны каталог, карточка отеля, создание отзыва и управление собственными бронированиями. Сотрудник дополнительно видит пункт «Постояльцы» в навигации. Само представление также защищено проверкой <code>is_staff</code>, то есть скрытие ссылки не является единственным уровнем защиты.</p>
+<pre><code class="language-python">class StaffRequiredMixin(UserPassesTestMixin):
+    def test_func(self):
+        return self.request.user.is_authenticated and self.request.user.is_staff
+</code></pre>
+<p>Клиентский отчёт показывает постояльцев за последние 30 дней и позволяет отфильтровать строки по отелю.</p>
+<p><img alt="Отчёт о постояльцах за последние 30 дней" src="../images/guest-report.png" /></p>
+<h2 id="_16">Маршруты приложения</h2>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Назначение</th>
+<th>Доступ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/</code></td>
+<td>каталог отелей</td>
+<td>всем</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/hotels/&lt;id&gt;/</code></td>
+<td>карточка отеля</td>
+<td>всем</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/accounts/register/</code></td>
+<td>регистрация</td>
+<td>всем</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/accounts/login/</code></td>
+<td>вход</td>
+<td>всем</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/room-types/&lt;id&gt;/reserve/</code></td>
+<td>бронирование</td>
+<td>авторизованным</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/reservations/</code></td>
+<td>свои бронирования</td>
+<td>авторизованным</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/reservations/&lt;id&gt;/update/</code></td>
+<td>изменение своей заявки</td>
+<td>владельцу заявки</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/reservations/&lt;id&gt;/delete/</code></td>
+<td>удаление своей заявки</td>
+<td>владельцу заявки</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/reservations/&lt;id&gt;/review/</code></td>
+<td>отзыв о проживании</td>
+<td>владельцу завершённой заявки</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/staff/guests/</code></td>
+<td>постояльцы за 30 дней</td>
+<td>сотрудникам</td>
+</tr>
+<tr>
+<td>GET, POST</td>
+<td><code>/admin/</code></td>
+<td>административная панель</td>
+<td>сотрудникам</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
