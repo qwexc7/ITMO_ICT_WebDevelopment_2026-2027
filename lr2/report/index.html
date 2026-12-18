@@ -12,6 +12,8 @@
         <link rel="prev" href="../../lr1/report/">
       
       
+        <link rel="next" href="../../lr3/report/">
+      
       
         
       
@@ -503,6 +505,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr3/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -744,14 +773,14 @@
 <p>Администратор управляет справочниками через Django Admin, заселяет и выселяет гостей, а в клиентской части получает отчёт о постояльцах за последний месяц.</p>
 <h2 id="_3">Структура проекта</h2>
 <p>Проект разделён на приложение <code>accounts</code>, отвечающее за пользователей, и приложение <code>hotels</code>, содержащее предметную область бронирования.</p>
-<pre><code class="language-text">hotel_project/
+<div class="highlight"><pre><span></span><code>hotel_project/
 ├── accounts/               # регистрация, вход и пользовательская модель
 ├── hotels/                 # отели, номера, бронирования и отзывы
 ├── templates/              # Jinja2-шаблоны
 ├── static/css/styles.css   # стили клиентской части
 ├── hotel_booking/          # настройки и корневая маршрутизация
 └── manage.py
-</code></pre>
+</code></pre></div>
 <h2 id="_4">Модель данных</h2>
 <table>
 <thead>
@@ -800,43 +829,43 @@
 </tbody>
 </table>
 <p>Связи между сущностями:</p>
-<pre><code class="language-text">User 1 ─── N Hotel
+<div class="highlight"><pre><span></span><code>User 1 ─── N Hotel
 Hotel 1 ─── N RoomType  N ─── N Amenity
 Hotel 1 ─── N Room
 RoomType 1 ─── N Room
 User 1 ─── N Reservation N ─── 1 Room
 Reservation 1 ─── 0..1 Review
-</code></pre>
+</code></pre></div>
 <h3 id="_5">Пользовательская модель</h3>
 <p>Модель пользователя расширяет стандартный <code>AbstractUser</code>. Это сохраняет готовые механизмы Django для паролей, групп и разрешений, но позволяет добавить уникальную электронную почту и номер телефона.</p>
-<pre><code class="language-python">class User(AbstractUser):
-    email = models.EmailField(unique=True)
-    phone_number = models.CharField(max_length=20, blank=True)
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">User</span><span class="p">(</span><span class="n">AbstractUser</span><span class="p">):</span>
+    <span class="n">email</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">EmailField</span><span class="p">(</span><span class="n">unique</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">phone_number</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">CharField</span><span class="p">(</span><span class="n">max_length</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">blank</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 
-    REQUIRED_FIELDS = [&quot;email&quot;]
-</code></pre>
+    <span class="n">REQUIRED_FIELDS</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"email"</span><span class="p">]</span>
+</code></pre></div>
 <p>В настройках проекта она подключена параметром <code>AUTH_USER_MODEL = "accounts.User"</code>. Остальные модели ссылаются на неё через <code>settings.AUTH_USER_MODEL</code>, поэтому приложение не зависит от конкретной реализации пользователя.</p>
 <h3 id="_6">Проверка корректности бронирования</h3>
 <p>Модель и форма проверяют, что дата выезда позже даты заезда, количество гостей не превышает вместимость, а один номер не занят пересекающимся активным бронированием. Итоговая цена вычисляется автоматически как произведение числа ночей на стоимость типа номера.</p>
-<pre><code class="language-python">conflicting = Reservation.objects.filter(
-    room=self.room,
-    status__in=(&quot;pending&quot;, &quot;confirmed&quot;, &quot;checked_in&quot;),
-    check_in_date__lt=self.check_out_date,
-    check_out_date__gt=self.check_in_date,
-).exclude(pk=self.pk)
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="n">conflicting</span> <span class="o">=</span> <span class="n">Reservation</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span>
+    <span class="n">room</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">room</span><span class="p">,</span>
+    <span class="n">status__in</span><span class="o">=</span><span class="p">(</span><span class="s2">"pending"</span><span class="p">,</span> <span class="s2">"confirmed"</span><span class="p">,</span> <span class="s2">"checked_in"</span><span class="p">),</span>
+    <span class="n">check_in_date__lt</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">check_out_date</span><span class="p">,</span>
+    <span class="n">check_out_date__gt</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">check_in_date</span><span class="p">,</span>
+<span class="p">)</span><span class="o">.</span><span class="n">exclude</span><span class="p">(</span><span class="n">pk</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">pk</span><span class="p">)</span>
+</code></pre></div>
 <h2 id="_7">Реализация клиентской части</h2>
 <h3 id="_8">Регистрация и авторизация</h3>
 <p>Регистрация выполнена отдельной формой на основе <code>UserCreationForm</code>. После успешного создания аккаунта пользователь переходит на страницу входа. Неавторизованный посетитель может изучать каталог, но для бронирования перенаправляется на страницу входа.</p>
 <p><img alt="Форма регистрации нового пользователя" src="../images/registration.png" /></p>
 <h3 id="_9">Каталог, поиск и фильтрация</h3>
 <p>Каталог реализован представлением <code>HotelListView</code>. ORM-запрос сразу вычисляет минимальную стоимость номера и средний рейтинг отеля. Поддерживаются текстовый поиск, фильтры по вместимости, диапазону цены и удобствам, а также сортировка по названию, цене и рейтингу.</p>
-<pre><code class="language-python">class HotelListView(ListView):
-    model = Hotel
-    template_name = &quot;hotels/hotel_list.jinja2&quot;
-    context_object_name = &quot;hotels&quot;
-    paginate_by = 6
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">HotelListView</span><span class="p">(</span><span class="n">ListView</span><span class="p">):</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">Hotel</span>
+    <span class="n">template_name</span> <span class="o">=</span> <span class="s2">"hotels/hotel_list.jinja2"</span>
+    <span class="n">context_object_name</span> <span class="o">=</span> <span class="s2">"hotels"</span>
+    <span class="n">paginate_by</span> <span class="o">=</span> <span class="mi">6</span>
+</code></pre></div>
 <p>Параметры фильтрации хранятся в query string и сохраняются при переходе между страницами. Для большого количества страниц используется сокращённый диапазон <code>get_elided_page_range</code>, поэтому навигация не превращается в длинный список номеров.</p>
 <p><img alt="Каталог доступных отелей" src="../images/hotel-catalog.png" /></p>
 <p><img alt="Фильтрация отелей по заданным параметрам" src="../images/catalog-filter.png" /></p>
@@ -846,12 +875,12 @@ Reservation 1 ─── 0..1 Review
 <p><img alt="Подробная информация об отеле и типах номеров" src="../images/hotel-detail.png" /></p>
 <h3 id="_11">Создание бронирования</h3>
 <p>Пользователь выбирает даты и число гостей. Контроллер ищет свободный физический номер выбранного типа. Если все номера заняты, форма показывает ошибку и данные не сохраняются.</p>
-<pre><code class="language-python">room = find_available_room(
-    self.get_room_type(),
-    form.cleaned_data[&quot;check_in_date&quot;],
-    form.cleaned_data[&quot;check_out_date&quot;],
-)
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="n">room</span> <span class="o">=</span> <span class="n">find_available_room</span><span class="p">(</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">get_room_type</span><span class="p">(),</span>
+    <span class="n">form</span><span class="o">.</span><span class="n">cleaned_data</span><span class="p">[</span><span class="s2">"check_in_date"</span><span class="p">],</span>
+    <span class="n">form</span><span class="o">.</span><span class="n">cleaned_data</span><span class="p">[</span><span class="s2">"check_out_date"</span><span class="p">],</span>
+<span class="p">)</span>
+</code></pre></div>
 <p><img alt="Форма бронирования номера" src="../images/reservation-form.png" /></p>
 <h3 id="_12">Управление своими бронированиями</h3>
 <p>Страница «Мои бронирования» показывает пользователю только его записи. Редактирование и удаление разрешено для статусов «ожидает подтверждения» и «подтверждено». Ограничение выполняется на сервере через фильтрацию <code>guest=self.request.user</code>, поэтому подмена URL не открывает чужое бронирование.</p>
@@ -864,10 +893,10 @@ Reservation 1 ─── 0..1 Review
 <p><img alt="Управление бронированиями и действия администратора" src="../images/admin-reservation-actions.png" /></p>
 <h2 id="_15">Разграничение прав в клиентском интерфейсе</h2>
 <p>Для обычного пользователя доступны каталог, карточка отеля, создание отзыва и управление собственными бронированиями. Сотрудник дополнительно видит пункт «Постояльцы» в навигации. Само представление также защищено проверкой <code>is_staff</code>, то есть скрытие ссылки не является единственным уровнем защиты.</p>
-<pre><code class="language-python">class StaffRequiredMixin(UserPassesTestMixin):
-    def test_func(self):
-        return self.request.user.is_authenticated and self.request.user.is_staff
-</code></pre>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">StaffRequiredMixin</span><span class="p">(</span><span class="n">UserPassesTestMixin</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">test_func</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">user</span><span class="o">.</span><span class="n">is_authenticated</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">user</span><span class="o">.</span><span class="n">is_staff</span>
+</code></pre></div>
 <p>Клиентский отчёт показывает постояльцев за последние 30 дней и позволяет отфильтровать строки по отелю.</p>
 <p><img alt="Отчёт о постояльцах за последние 30 дней" src="../images/guest-report.png" /></p>
 <h2 id="_16">Маршруты приложения</h2>

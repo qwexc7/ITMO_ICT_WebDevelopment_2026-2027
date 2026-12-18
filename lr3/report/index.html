@@ -1,0 +1,1400 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../lr2/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Лабораторная работа №3 - Веб-программирование. Прудий Ярослав. К3342</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#no3" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Прудий Ярослав. К3342" class="md-header__button md-logo" aria-label="Веб-программирование. Прудий Ярослав. К3342" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Прудий Ярослав. К3342
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Лабораторная работа №3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Прудий Ярослав. К3342" class="md-nav__button md-logo" aria-label="Веб-программирование. Прудий Ярослав. К3342" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Прудий Ярослав. К3342
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Индивидуальный вариант
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель данных
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация серверной части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализация серверной части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Получение информации о книге
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выдача и возврат книги
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и месячный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Маршруты приложения
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Маршруты приложения">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Авторизация и доступ к API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Авторы, книги и залы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Экземпляры книг
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Читатели
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выдача и возврат
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнительные маршруты Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Цель работы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Индивидуальный вариант
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Структура проекта
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Модель данных
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Реализация серверной части
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Реализация серверной части">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Регистрация и авторизация
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Получение информации о книге
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выдача и возврат книги
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и месячный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Маршруты приложения
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Маршруты приложения">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Авторизация и доступ к API
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Авторы, книги и залы
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Экземпляры книг
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Читатели
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выдача и возврат
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитика и отчёт
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Дополнительные маршруты Djoser
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="no3">Лабораторная работа №3. Библиотека</h1>
+<p><strong>Выполнил:</strong> Прудий Ярослав<br />
+<strong>Группа:</strong> К3342</p>
+<h2 id="_1">Цель работы</h2>
+<p>Освоить разработку REST API средствами Django и Django REST Framework.</p>
+<h2 id="_2">Индивидуальный вариант</h2>
+<p>Вариант 2 — «Библиотека». Сотрудники библиотеки ведут учёт книг и читателей, оформляют выдачу, возврат и списание книг. За выбранный месяц можно получить отчёт по каждому залу и по библиотеке в целом.</p>
+<h2 id="_3">Структура проекта</h2>
+<p>В <code>library_project</code> находятся настройки Django и маршруты проекта. Основная часть приложения реализована в <code>library_app</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>models.py</code></td>
+<td>Модели и связи в PostgreSQL</td>
+</tr>
+<tr>
+<td><code>serializers.py</code></td>
+<td>Проверка данных и формирование ответа</td>
+</tr>
+<tr>
+<td><code>views.py</code>, <code>urls.py</code></td>
+<td>Обработка запросов и маршруты API</td>
+</tr>
+<tr>
+<td><code>services.py</code></td>
+<td>Регистрация читателей, перемещение и выдача книг</td>
+</tr>
+<tr>
+<td><code>reports.py</code></td>
+<td>Аналитика и месячный отчёт</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">Модель данных</h2>
+<p><a href="../schema.png"><img alt="Схема базы данных библиотеки" src="../schema.png" /></a></p>
+<p>Одному изданию <code>Book</code> может соответствовать несколько экземпляров <code>BookCopy</code>. У издания есть шифр, у каждого экземпляра — свой инвентарный номер. Связь между книгами и авторами реализована через таблицу <code>book_author</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">authors</span> <span class="o">=</span> <span class="n">models</span><span class="o">.</span><span class="n">ManyToManyField</span><span class="p">(</span><span class="n">Author</span><span class="p">,</span> <span class="n">through</span><span class="o">=</span><span class="s2">"BookAuthor"</span><span class="p">,</span> <span class="n">related_name</span><span class="o">=</span><span class="s2">"books"</span><span class="p">)</span>
+</code></pre></div>
+<p>В <code>ReaderPlacement</code> и <code>CopyPlacement</code> хранится история закреплений за залами. При переводе закрывается предыдущий период и открывается новый. По этим данным можно определить, в каком зале находился экземпляр или числился читатель на выбранную дату.</p>
+<h2 id="_5">Реализация серверной части</h2>
+<h3 id="_6">Регистрация и авторизация</h3>
+<p>Для регистрации и входа сотрудников используется Djoser. После входа сотрудник получает токен и передаёт его в заголовке <code>Authorization: Token &lt;токен&gt;</code>. Читатели хранятся отдельно в модели <code>Reader</code>.</p>
+<h3 id="_7">Получение информации о книге</h3>
+<p>Запрос <code>GET /api/books/1/</code> возвращает сведения об издании, его авторах и экземплярах. Вложенные сериализаторы позволяют получить за один запрос данные по связям «многие ко многим» и «один ко многим».</p>
+<div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">BookDetailSerializer</span><span class="p">(</span><span class="n">BookSerializer</span><span class="p">):</span>
+    <span class="n">authors</span> <span class="o">=</span> <span class="n">AuthorSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">copies</span> <span class="o">=</span> <span class="n">CopySerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">stock_by_hall</span> <span class="o">=</span> <span class="n">serializers</span><span class="o">.</span><span class="n">SerializerMethodField</span><span class="p">()</span>
+</code></pre></div>
+<h3 id="_8">Выдача и возврат книги</h3>
+<p>Перед выдачей проверяется, что читатель состоит в библиотеке, а экземпляр не списан и не выдан другому читателю. Проверка и создание записи выполняются в одной транзакции.</p>
+<div class="highlight"><pre><span></span><code><span class="nd">@transaction</span><span class="o">.</span><span class="n">atomic</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">issue</span><span class="p">(</span><span class="n">copy</span><span class="p">,</span> <span class="n">reader</span><span class="p">):</span>
+    <span class="n">reader</span> <span class="o">=</span> <span class="n">active_reader</span><span class="p">(</span><span class="n">reader</span><span class="o">.</span><span class="n">pk</span><span class="p">)</span>
+    <span class="n">copy</span> <span class="o">=</span> <span class="n">active_copy</span><span class="p">(</span><span class="n">copy</span><span class="o">.</span><span class="n">pk</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">copy</span><span class="o">.</span><span class="n">loans</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">closed_at</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+        <span class="k">raise</span> <span class="n">ValidationError</span><span class="p">(</span><span class="s2">"Экземпляр уже выдан."</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">BookLoan</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">create</span><span class="p">(</span><span class="n">reader</span><span class="o">=</span><span class="n">reader</span><span class="p">,</span> <span class="n">copy</span><span class="o">=</span><span class="n">copy</span><span class="p">,</span> <span class="n">issued_at</span><span class="o">=</span><span class="n">timezone</span><span class="o">.</span><span class="n">now</span><span class="p">())</span>
+</code></pre></div>
+<p>Пример запроса на выдачу книги</p>
+<div class="highlight"><pre><span></span><code><span class="nf">POST</span> <span class="nn">/api/loans/</span> <span class="kr">HTTP</span><span class="o">/</span><span class="m">1.1</span>
+<span class="na">Authorization</span><span class="o">:</span> <span class="l">Token &lt;токен&gt;</span>
+<span class="na">Content-Type</span><span class="o">:</span> <span class="l">application/json</span>
+
+<span class="p">{</span><span class="nt">"copy"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"reader"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">}</span>
+</code></pre></div>
+<p>Сервер вернул <code>201 Created</code>. При повторной попытке выдать тот же экземпляр сервер вернул <code>400 Bad Request</code> и сообщение «Экземпляр уже выдан».</p>
+<p>Для возврата используется <code>POST /api/loans/2/return/</code>, где 2 — номер выдачи. При возврате заполняются <code>returned_at</code> и <code>closed_at</code>. При потере выдача закрывается без даты возврата, а экземпляр списывается.</p>
+<h3 id="_9">Аналитика и месячный отчёт</h3>
+<p>Для поиска книг, которые остались в одном или двух экземплярах, подсчитывается количество несписанных экземпляров каждого издания. Затем выбираются открытые выдачи этих книг.</p>
+<div class="highlight"><pre><span></span><code><span class="n">books</span> <span class="o">=</span> <span class="n">Book</span><span class="o">.</span><span class="n">objects</span><span class="o">.</span><span class="n">annotate</span><span class="p">(</span>
+    <span class="n">stock</span><span class="o">=</span><span class="n">Count</span><span class="p">(</span><span class="s2">"copies"</span><span class="p">,</span> <span class="nb">filter</span><span class="o">=</span><span class="n">Q</span><span class="p">(</span><span class="n">copies__written_off_at</span><span class="o">=</span><span class="kc">None</span><span class="p">))</span>
+<span class="p">)</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">stock__range</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+</code></pre></div>
+<p>Запрос <code>GET /api/reports/monthly/?year=2026&amp;month=12</code> возвращает количество экземпляров и читателей на конец каждого дня декабря. Выданная книга остаётся в фонде своего зала. Новые читатели учитываются по залу первоначальной записи.</p>
+<p>Фрагмент ответа за 18 декабря</p>
+<div class="highlight"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"date"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-12-18"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"halls"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span><span class="nt">"hall"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"copies"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"readers"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">},</span>
+<span class="w">    </span><span class="p">{</span><span class="nt">"hall"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"copies"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"readers"</span><span class="p">:</span><span class="w"> </span><span class="mi">0</span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"total"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="nt">"copies"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"readers"</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="_10">Маршруты приложения</h2>
+<p>В таблицах <code>{id}</code> обозначает идентификатор записи. Метод <code>PUT</code> обновляет объект целиком, <code>PATCH</code> — отдельные поля.</p>
+<h3 id="api">Авторизация и доступ к API</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/</code></td>
+<td><code>username</code>, <code>password</code>, при необходимости <code>email</code></td>
+<td>201, ID и данные пользователя</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/login/</code></td>
+<td><code>username</code>, <code>password</code></td>
+<td>200, <code>auth_token</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/me/</code></td>
+<td>Токен</td>
+<td>200, <code>id</code>, <code>username</code>, <code>email</code></td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/token/logout/</code></td>
+<td>Токен</td>
+<td>204, токен отозван</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/</code></td>
+<td>Токен</td>
+<td>200, ссылки на коллекции роутера</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_11">Авторы, книги и залы</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/authors/</code></td>
+<td>—</td>
+<td>200, авторы</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/authors/</code></td>
+<td><code>full_name</code></td>
+<td>201, автор с ID</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/authors/{id}/</code></td>
+<td>ID автора</td>
+<td>200, автор</td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/api/authors/{id}/</code></td>
+<td><code>full_name</code></td>
+<td>200, обновлённый автор</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/api/authors/{id}/</code></td>
+<td>ID автора</td>
+<td>204</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/books/</code></td>
+<td>—</td>
+<td>200, издания с ID авторов</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/books/</code></td>
+<td><code>title</code>, <code>publisher</code>, <code>publication_year</code>, <code>section</code>, <code>cipher</code>, <code>authors</code></td>
+<td>201, издание</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/books/{id}/</code></td>
+<td>ID издания</td>
+<td>200, издание с <code>authors</code>, <code>copies</code>, <code>stock_by_hall</code></td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/api/books/{id}/</code></td>
+<td>Поля издания, в том числе <code>cipher</code> для переклассификации</td>
+<td>200, обновлённое издание</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/api/books/{id}/</code></td>
+<td>ID издания без экземпляров</td>
+<td>204</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/halls/</code></td>
+<td>—</td>
+<td>200, залы</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/halls/</code></td>
+<td><code>hall_number</code>, <code>name</code>, <code>capacity</code> &gt; 0</td>
+<td>201, зал</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/halls/{id}/</code></td>
+<td>ID зала</td>
+<td>200, зал с текущими закреплениями <code>readers</code></td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/api/halls/{id}/</code></td>
+<td>Поля зала</td>
+<td>200, обновлённый зал</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/api/halls/{id}/</code></td>
+<td>ID зала без истории размещений</td>
+<td>204</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_12">Экземпляры книг</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/copies/</code></td>
+<td>—</td>
+<td>200, все экземпляры, включая списанные</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/copies/</code></td>
+<td><code>book</code>, <code>inventory_number</code>, <code>hall</code></td>
+<td>201, принятый экземпляр</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/copies/{id}/</code></td>
+<td>ID экземпляра</td>
+<td>200, экземпляр и текущий зал</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/copies/{id}/placements/</code></td>
+<td>ID экземпляра</td>
+<td>200, периоды размещения по времени</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/copies/{id}/transfer/</code></td>
+<td><code>hall</code> — ID нового зала</td>
+<td>200, экземпляр после перевода</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/copies/{id}/write-off/</code></td>
+<td><code>reason</code> — причина списания</td>
+<td>200, экземпляр с датой и причиной списания</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_13">Читатели</h3>
+<p>При создании карточки обязательны <code>ticket_number</code>, <code>last_name</code>, <code>first_name</code>, <code>passport</code>, <code>birth_date</code> в формате <code>YYYY-MM-DD</code>, <code>address</code>, <code>phone</code>, <code>education</code> и <code>hall</code>. Отчество <code>middle_name</code> и степень <code>academic_degree</code> необязательны. Значения <code>education</code> — <code>primary</code>, <code>secondary</code> и <code>higher</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/readers/</code></td>
+<td>—</td>
+<td>200, все карточки, включая выписанных</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/readers/</code></td>
+<td>Поля карточки и ID зала</td>
+<td>201, зарегистрированный читатель</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/readers/{id}/</code></td>
+<td>ID читателя</td>
+<td>200, карточка с текущим залом</td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/api/readers/{id}/</code></td>
+<td>Поля карточки, кроме зала и билета</td>
+<td>200, обновлённая карточка</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/readers/{id}/placements/</code></td>
+<td>ID читателя</td>
+<td>200, история закреплений</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/readers/{id}/transfer/</code></td>
+<td><code>hall</code> — ID нового зала</td>
+<td>200, карточка после перевода</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/readers/{id}/reregister/</code></td>
+<td>Новый <code>ticket_number</code> или <code>{}</code></td>
+<td>200, обновлена дата перерегистрации</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/readers/{id}/exclude/</code></td>
+<td>ID читателя</td>
+<td>200, заполнено <code>excluded_at</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/readers/expired/</code></td>
+<td>—</td>
+<td>200, кандидаты на выписку</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/readers/exclude-expired/</code></td>
+<td>—</td>
+<td>200, <code>count</code> и <code>excluded_ids</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/readers/{id}/loans/</code></td>
+<td><code>?history=1</code> — вся история</td>
+<td>200, открытые выдачи или история</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_14">Выдача и возврат</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/loans/</code></td>
+<td>—</td>
+<td>200, открытые и завершённые выдачи</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/loans/</code></td>
+<td><code>copy</code>, <code>reader</code> — ID экземпляра и читателя</td>
+<td>201, запись выдачи</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/loans/{id}/</code></td>
+<td>ID выдачи</td>
+<td>200, запись с датами</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/loans/{id}/return/</code></td>
+<td>ID выдачи</td>
+<td>200, закрытие с причиной <code>returned</code></td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/loans/{id}/lost/</code></td>
+<td>ID выдачи</td>
+<td>200, закрытие с причиной <code>lost</code> и списание экземпляра</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_15">Аналитика и отчёт</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/api/analytics/overdue/</code></td>
+<td>—</td>
+<td>200, читатели с открытой выдачей старше календарного месяца</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/analytics/rare-books/</code></td>
+<td>—</td>
+<td>200, читатели и выдачи редких изданий</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/analytics/under-20/</code></td>
+<td>—</td>
+<td>200, <code>count</code> активных читателей младше 20 лет</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/analytics/education/</code></td>
+<td>—</td>
+<td>200, <code>total</code> и <code>percent</code> по образованию и степени</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/reports/monthly/</code></td>
+<td><code>year</code> от 1 до 9998, <code>month</code> от 1 до 12</td>
+<td>200, <code>halls</code>, <code>new_readers</code> и массив <code>days</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="djoser">Дополнительные маршруты Djoser</h3>
+<p>Почтовая активация отключена. Для восстановления доступа по почте требуется настройка отправки писем.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/auth/</code></td>
+<td>Токен</td>
+<td>200, ссылка на пользователей</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/</code></td>
+<td>Токен</td>
+<td>200, доступные профили</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/auth/users/{id}/</code></td>
+<td>ID пользователя</td>
+<td>200, профиль</td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/auth/users/{id}/</code></td>
+<td>Поля профиля, например <code>email</code></td>
+<td>200, профиль</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/auth/users/{id}/</code></td>
+<td><code>current_password</code></td>
+<td>204</td>
+</tr>
+<tr>
+<td>PUT, PATCH</td>
+<td><code>/auth/users/me/</code></td>
+<td>Поля своего профиля</td>
+<td>200, профиль</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td><code>/auth/users/me/</code></td>
+<td><code>current_password</code></td>
+<td>204</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/set_password/</code></td>
+<td><code>current_password</code>, <code>new_password</code></td>
+<td>204</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/set_username/</code></td>
+<td><code>current_password</code>, <code>new_username</code></td>
+<td>204</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/activation/</code></td>
+<td><code>uid</code>, <code>token</code></td>
+<td>204 при активации</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/resend_activation/</code></td>
+<td><code>email</code></td>
+<td>400 при отключённой активации</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_password/</code></td>
+<td><code>email</code></td>
+<td>204 при настроенном сбросе</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_password_confirm/</code></td>
+<td><code>uid</code>, <code>token</code>, <code>new_password</code></td>
+<td>204</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_username/</code></td>
+<td><code>email</code></td>
+<td>204 при настроенном сбросе</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/auth/users/reset_username_confirm/</code></td>
+<td><code>uid</code>, <code>token</code>, <code>new_username</code></td>
+<td>204</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
